@@ -1,4 +1,4 @@
-const CACHE_NAME = "appcampo-lcdp-v25";
+const CACHE_NAME = "appcampo-lcdp-v26";
 const APP_SHELL = [
   "./",
   "./index.html",
