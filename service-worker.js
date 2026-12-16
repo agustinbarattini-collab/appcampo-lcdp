@@ -1,4 +1,4 @@
-const CACHE_NAME = "appcampo-lcdp-v26";
+const CACHE_NAME = "appcampo-lcdp-v27";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -15,6 +15,8 @@ const APP_SHELL = [
   "./js/aplicacionesFitosanitarios.js",
   "./js/siembra.js",
   "./js/ordenesTrabajo.js",
+  "./js/reasignarOrden.js",
+  "./js/editarOrden.js",
   "./js/geoLotes.js",
   "./js/lotesGeo.js",
   "./js/zonaOrden.js",
